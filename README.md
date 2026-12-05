@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/sozo-app-updater](https://github.com/MarshMeadow/sozo-app-updater)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 # Sozo App Updater Website
 
 <p align="center">
